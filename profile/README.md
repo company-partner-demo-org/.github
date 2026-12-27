@@ -4,7 +4,7 @@
 
 This is where [Hub](https://github.com/Hub-xyz) builds small, specific businesses around robotics and everyday work. There are 150 of them, from a laundry that weighs every bag to a shop that matches cabinet pulls to the holes you already have. Each one has its own name, look and working app.
 
-They’re being built in the open web, so have a look around. None of them is taking orders, bookings or accounts yet.
+Have a look around. None of them is taking orders, bookings or accounts yet.
 
 ## Visit one
 
