@@ -6,9 +6,9 @@ This is where [Hub](https://github.com/Hub-xyz) builds small, specific businesse
 
 Have a look around. None of them is taking orders, bookings or accounts yet.
 
-## Visit one
+## Live now
 
-90 have a site you can open today.
+90 have a site you can open. Last checked 27 December 2026.
 
 <details>
 <summary><strong>Laundry, linen and clothing</strong> (15)</summary>
@@ -65,7 +65,7 @@ Have a look around. None of them is taking orders, bookings or accounts yet.
 - [Ernest](https://ernest.hub-ecosystem.workers.dev): Supper, sorted by two o'clock.
 - [Hattie](https://hattie.hub-ecosystem.workers.dev): Hot lunch, no guessing at the counter.
 - [Goodwin](https://goodwin.hub-ecosystem.workers.dev): What's good in the field this week.
-- [/ viola](https://viola.hub-ecosystem.workers.dev): Build it on the chilled line.
+- [Viola](https://viola.hub-ecosystem.workers.dev): Build it on the chilled line.
 - [Mabel’s](https://mabels.hub-ecosystem.workers.dev): Something warm, at a time you choose.
 - [Nell’s](https://nells.hub-ecosystem.workers.dev): Your usual, at whichever counter is closest.
 - [Ruth](https://ruth.hub-ecosystem.workers.dev): A freezer full of good decisions.
@@ -103,7 +103,7 @@ Have a look around. None of them is taking orders, bookings or accounts yet.
 - [Leonard](https://leonard.hub-ecosystem.workers.dev): Pick a wash, get a pass.
 - [Glenn](https://glenn.hub-ecosystem.workers.dev): Pick a car. Dial your miles.
 - [Chesterfield](https://chesterfield.hub-ecosystem.workers.dev): Know your stone before you turn on the hose.
-- [/ floyd](https://floyd.hub-ecosystem.workers.dev): Draw the driveway, get the quote.
+- [Floyd](https://floyd.hub-ecosystem.workers.dev): Draw the driveway, get the quote.
 
 </details>
 
@@ -142,13 +142,117 @@ Have a look around. None of them is taking orders, bookings or accounts yet.
 
 - [Della](https://della.hub-ecosystem.workers.dev): One careful owner, one spare derailleur.
 - [Norman](https://norman.hub-ecosystem.workers.dev): Bin day, without the guesswork.
-- [/ pearl](https://pearl.hub-ecosystem.workers.dev): Count the cans, keep the change.
+- [Pearl](https://pearl.hub-ecosystem.workers.dev): Count the cans, keep the change.
 - [Lottie](https://lottie.hub-ecosystem.workers.dev): Paper worth writing on.
 - [Edna](https://edna.hub-ecosystem.workers.dev): Your post, wherever you happen to be.
 
 </details>
 
-The other 60 aren’t able to deploy right now because the hosting account is full.
+## Not live yet
+
+The other 60 have no site to open. The hosting account is full.
+
+<details>
+<summary><strong>Furniture, fixtures and things with wheels</strong> (2)</summary>
+
+- Bell Appliance: Appliance assembly
+- Vernon Homes: Finished homes
+
+</details>
+
+<details>
+<summary><strong>Cleaning and places to stay</strong> (6)</summary>
+
+- Brightwork Robotics: Surface cleaning unit
+- Otis Commercial: Guest room cleaning
+- Whitaker Maintenance: Residential turnover
+- Burke Detailing: Vehicle preparation
+- Bennett Grounds: Exterior washing
+- The Linden: Motel stays
+
+</details>
+
+<details>
+<summary><strong>Networks and home tech</strong> (5)</summary>
+
+- Ferrule Robotics: Connector insertion bench
+- Last Span: Premises cable preparation
+- Reed Data: Managed rack connections
+- Alden Networks: Installed home wiring
+- Lineman Supply: Tested cable kits
+
+</details>
+
+<details>
+<summary><strong>Machine tending</strong> (7)</summary>
+
+- Spindle Robotics: Machine-tending cell
+- Foundry House: Print-farm tending
+- Mill Run: Machining capacity
+- Clayton Prototypes: Short-run printed parts
+- Baxter Plastics: Replacement components
+- Franklin Mill: Machined blanks
+- Harding Hardware: Precision fittings
+
+</details>
+
+<details>
+<summary><strong>Sorting</strong> (10)</summary>
+
+- Sift Robotics: Sorting cell
+- Station Twelve: Returns grading
+- Continental Processing: Material separation
+- Finch Recommerce: Graded household returns
+- Foster Salvage: Recovered parts
+- Langford Recovery: Sorted recyclables
+- Franklin Press: Print & mail sorting
+- Helen: Secondhand homewares
+- Louise: Resale apparel
+- Alfred: Refurbished appliances
+
+</details>
+
+<details>
+<summary><strong>Moving and storage</strong> (15)</summary>
+
+- Dolly Robotics: Pallet handling unit
+- Clayton Freight: Dock transfers
+- Yard & Rail: Warehouse moves
+- Harlan Storage: Stored pallet space
+- Hayes Transport: Regional linehaul
+- Keene Delivery: Bulky item dispatch
+- Pike Materials: Building supply staging
+- Otis Storehouses: Self-storage
+- Winston: Seasonal storage
+- Walter Moving: Household moves
+- Earl: Intercity luggage
+- Gus: Furniture delivery
+- Stanley: Appliance delivery
+- Amos Yard: Garden materials
+- Rufus: Home renovation kits
+
+</details>
+
+<details>
+<summary><strong>Inspection</strong> (15)</summary>
+
+- Gauge Robotics: Visual inspection station
+- Goodmeasure: Product checks
+- Fieldstone: Site surveys
+- Beacon Quality: Outgoing lot reports
+- Crown Grading: Condition reports
+- Mercer Survey: Property photo reports
+- Civic Fieldwork: Maintenance observations
+- Vera: Travel strollers
+- Lewis: Checked travel luggage
+- Aubrey: Used car buying
+- Frances: Vintage watches
+- Harvey: Home walkthroughs
+- Inez: Rental check-in reports
+- Albert Roof Care: Roof upkeep
+- Willard: Seasonal home care
+
+</details>
 
 ## Build with the same pieces
 
