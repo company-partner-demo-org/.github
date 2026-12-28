@@ -5,11 +5,11 @@ All 178 repos, checked 27 December 2026. Most are private, so their links only o
 | Status | Repos | What it means |
 |---|---:|---|
 | Done | 3 | Nothing left to do |
-| Nearly done | 4 | Built and passing its tests, but not yet tried with real accounts or released |
-| In progress | 2 | Being built now |
-| Needs a live test | 13 | Live, but there’s no record of anyone finishing a real job on it |
+| Works live | 2 | Sign-in works and a real job has finished on the live site |
+| Nearly done | 6 | Built and passing its tests, but not yet tried with real accounts or released |
+| Needs a live test | 12 | Live and people can sign in, but there’s no record of a finished job |
 | Needs sign-in | 7 | Live, but people can’t sign in yet |
-| Not reviewed | 2 | Not checked properly yet |
+| Not reviewed | 1 | Not checked properly yet |
 | Website only | 88 | You can browse the site, but it doesn’t do real work yet |
 | Not live | 59 | No site, and it doesn’t do real work yet |
 
@@ -20,25 +20,26 @@ All 178 repos, checked 27 December 2026. Most are private, so their links only o
 | [Organization front page](https://github.com/company-partner-demo-org/.github) | Done | Nothing |  |
 | [Shared docs and directory](https://github.com/company-partner-demo-org/hub-venture-docs) | Done | Nothing |  |
 | [Shared test and deploy tools](https://github.com/company-partner-demo-org/hub-ecosystem-kit) | Done | Nothing. For our own use |  |
+| [PolicyPit](https://github.com/company-partner-demo-org/policypit) | Works live | Real users | [Open](https://policypit.pages.dev) |
+| [ShiftDeck](https://github.com/company-partner-demo-org/shiftdeck) | Works live | Real users | [Open](https://shiftdeck-inc.pages.dev) |
+| [Bennett Grounds](https://github.com/company-partner-demo-org/bennett-grounds) | Nearly done | Stripe, email and text message accounts, a server, and a trial with a real crew |  |
+| [BotFlow](https://github.com/company-partner-demo-org/botflow) | Nearly done | A Hub access key, an always-on computer and a trial with real routines. The site still shows the older version | [Open](https://botflow-tech.pages.dev) |
 | [FleetPulse](https://github.com/company-partner-demo-org/fleetpulse) | Nearly done | A Hub key, a paging account, an always-on computer, and a trial beside current alerts. The site still shows the older board | [Open](https://fleetpulse-ops.pages.dev) |
 | [Shared server, storage and payments](https://github.com/company-partner-demo-org/hub-venture-runtime) | Nearly done | The new Stripe payments published, and tested with a Stripe test account |  |
 | [Sterling Fulfillment](https://github.com/company-partner-demo-org/sterling-fulfillment) | Nearly done | Shopify and EasyPost test accounts, a server, and a trial in a real warehouse. The site still shows the old walkthrough | [Open](https://sterling-fulfillment.hub-ecosystem.workers.dev) |
 | [Sunday Kitchens](https://github.com/company-partner-demo-org/sunday-kitchens) | Nearly done | Stripe and email test accounts, a server, and real products. The site still shows the old walkthrough | [Open](https://sunday-kitchens.hub-ecosystem.workers.dev) |
-| [Bennett Grounds](https://github.com/company-partner-demo-org/bennett-grounds) | In progress | The working version finished, then payment, email and text message accounts, and a server |  |
-| [BotFlow](https://github.com/company-partner-demo-org/botflow) | In progress | Automations that run with no browser open, then a real sign-in | [Open](https://botflow-tech.pages.dev) |
-| [Aegis Robotics Insurance](https://github.com/company-partner-demo-org/aegis-robotics-insurance) | Needs a live test | A real sign-in and a full run on the live site | [Open](https://aegis-robotics-insurance.pages.dev) |
-| [AI assistant demo](https://github.com/company-partner-demo-org/demo-ai-assistant) | Needs a live test | A real sign-in and a full run on the live site | [Open](https://hub-demo-ai-assistant.pages.dev) |
-| [AssayLine](https://github.com/company-partner-demo-org/assayline) | Needs a live test | A real sign-in and a full run on the live site | [Open](https://assayline.pages.dev) |
-| [BotStage](https://github.com/company-partner-demo-org/botstage) | Needs a live test | A real sign-in and one hosted show with a viewer | [Open](https://botstage-labs.pages.dev) |
-| [Clinical operations demo](https://github.com/company-partner-demo-org/demo-clinical-ops) | Needs a live test | A real sign-in and a full run on the live site | [Open](https://hub-demo-clinical-ops.pages.dev) |
-| [DataBounty](https://github.com/company-partner-demo-org/databounty) | Needs a live test | A real sign-in, one bounty and an offer from a second organization | [Open](https://databounty.pages.dev) |
-| [LabWatch](https://github.com/company-partner-demo-org/labwatch) | Needs a live test | A real sign-in and one finished patrol | [Open](https://labwatch.pages.dev) |
-| [OEM Launchpad](https://github.com/company-partner-demo-org/oem-launchpad) | Needs a live test | A real sign-in and one published listing | [Open](https://oem-launchpad.pages.dev) |
-| [PolicyPit](https://github.com/company-partner-demo-org/policypit) | Needs a live test | A finished comparison on the live site. Sign-in already works | [Open](https://policypit.pages.dev) |
-| [SceneCraft](https://github.com/company-partner-demo-org/scenecraft) | Needs a live test | A real sign-in, a saved layout and a working share link | [Open](https://scenecraft-hq.pages.dev) |
-| [ShiftDeck](https://github.com/company-partner-demo-org/shiftdeck) | Needs a live test | A real sign-in, one shift and one recorded take | [Open](https://shiftdeck-inc.pages.dev) |
-| [WardFlow Health](https://github.com/company-partner-demo-org/wardflow-health) | Needs a live test | A real sign-in and a full run on the live site | [Open](https://wardflow-health.pages.dev) |
-| [Warehouse demo](https://github.com/company-partner-demo-org/demo-warehouse-wms) | Needs a live test | A real sign-in and a full run on the live site | [Open](https://hub-demo-warehouse-wms.pages.dev) |
+| [Aegis Robotics Insurance](https://github.com/company-partner-demo-org/aegis-robotics-insurance) | Needs a live test | One full job on the live site | [Open](https://aegis-robotics-insurance.pages.dev) |
+| [AI assistant demo](https://github.com/company-partner-demo-org/demo-ai-assistant) | Needs a live test | One full job on the live site | [Open](https://hub-demo-ai-assistant.pages.dev) |
+| [AssayLine](https://github.com/company-partner-demo-org/assayline) | Needs a live test | One full job on the live site | [Open](https://assayline.pages.dev) |
+| [BotStage](https://github.com/company-partner-demo-org/botstage) | Needs a live test | One hosted show with a viewer on another network | [Open](https://botstage-labs.pages.dev) |
+| [Clinical operations demo](https://github.com/company-partner-demo-org/demo-clinical-ops) | Needs a live test | One full job on the live site | [Open](https://hub-demo-clinical-ops.pages.dev) |
+| [DataBounty](https://github.com/company-partner-demo-org/databounty) | Needs a live test | One bounty, and an offer from a second organization | [Open](https://databounty.pages.dev) |
+| [LabWatch](https://github.com/company-partner-demo-org/labwatch) | Needs a live test | One finished patrol on the live site | [Open](https://labwatch.pages.dev) |
+| [OEM Launchpad](https://github.com/company-partner-demo-org/oem-launchpad) | Needs a live test | One published listing | [Open](https://oem-launchpad.pages.dev) |
+| [SceneCraft](https://github.com/company-partner-demo-org/scenecraft) | Needs a live test | A saved layout and a working share link on the live site | [Open](https://scenecraft-hq.pages.dev) |
+| [SentinelOps](https://github.com/company-partner-demo-org/sentinelops) | Needs a live test | One full job on the live site | [Open](https://sentinelops-2kn.pages.dev) |
+| [WardFlow Health](https://github.com/company-partner-demo-org/wardflow-health) | Needs a live test | One full job on the live site | [Open](https://wardflow-health.pages.dev) |
+| [Warehouse demo](https://github.com/company-partner-demo-org/demo-warehouse-wms) | Needs a live test | One full job on the live site | [Open](https://hub-demo-warehouse-wms.pages.dev) |
 | [Dark-store demo](https://github.com/company-partner-demo-org/demo-darkstore-fulfillment) | Needs sign-in | A sign-in client registered with Hub. Nobody can sign in until then | [Open](https://hub-demo-darkstore.hub-ecosystem.workers.dev) |
 | [Facilities desk demo](https://github.com/company-partner-demo-org/demo-facilities-desk) | Needs sign-in | A sign-in client registered with Hub. Nobody can sign in until then | [Open](https://hub-demo-facilities.hub-ecosystem.workers.dev) |
 | [Factory demo](https://github.com/company-partner-demo-org/demo-factory-mes) | Needs sign-in | A sign-in client registered with Hub. Nobody can sign in until then | [Open](https://hub-demo-factory-mes.hub-ecosystem.workers.dev) |
@@ -47,7 +48,6 @@ All 178 repos, checked 27 December 2026. Most are private, so their links only o
 | [Mise Robotics](https://github.com/company-partner-demo-org/mise-robotics) | Needs sign-in | A sign-in client registered with Hub. Nobody can sign in until then | [Open](https://mise-robotics.pages.dev) |
 | [SiteHand](https://github.com/company-partner-demo-org/sitehand) | Needs sign-in | A sign-in client registered with Hub. Nobody can sign in until then | [Open](https://sitehand.pages.dev) |
 | [Hub Work browser SDK](https://github.com/company-partner-demo-org/hub-work-sdk) | Not reviewed | A check that it works outside our own apps |  |
-| [SentinelOps](https://github.com/company-partner-demo-org/sentinelops) | Not reviewed | Its real address found. The obvious one belongs to another company |  |
 | [Abbott Fixtures](https://github.com/company-partner-demo-org/abbott-fixtures) | Website only | Real accounts, orders and records in place of the sample ones | [Open](https://abbott-fixtures.hub-ecosystem.workers.dev) |
 | [Agnes](https://github.com/company-partner-demo-org/agnes) | Website only | Real accounts, orders and records in place of the sample ones | [Open](https://agnes.hub-ecosystem.workers.dev) |
 | [Albert](https://github.com/company-partner-demo-org/albert) | Website only | Real accounts, orders and records in place of the sample ones | [Open](https://albert.hub-ecosystem.workers.dev) |
