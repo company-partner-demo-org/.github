@@ -5,8 +5,8 @@ All 178 repos, checked 27 December 2026. Most are private, so their links only o
 | Status | Repos | What it means |
 |---|---:|---|
 | Done | 3 | Nothing left to do |
-| Nearly done | 3 | Built and passing its tests, but not yet tried with real accounts or released |
-| In progress | 3 | Being built now |
+| Nearly done | 4 | Built and passing its tests, but not yet tried with real accounts or released |
+| In progress | 2 | Being built now |
 | Needs a live test | 13 | Live, but there’s no record of anyone finishing a real job on it |
 | Needs sign-in | 7 | Live, but people can’t sign in yet |
 | Not reviewed | 2 | Not checked properly yet |
@@ -20,12 +20,12 @@ All 178 repos, checked 27 December 2026. Most are private, so their links only o
 | [Organization front page](https://github.com/company-partner-demo-org/.github) | Done | Nothing |  |
 | [Shared docs and directory](https://github.com/company-partner-demo-org/hub-venture-docs) | Done | Nothing |  |
 | [Shared test and deploy tools](https://github.com/company-partner-demo-org/hub-ecosystem-kit) | Done | Nothing. For our own use |  |
+| [FleetPulse](https://github.com/company-partner-demo-org/fleetpulse) | Nearly done | A Hub key, a paging account, an always-on computer, and a trial beside current alerts. The site still shows the older board | [Open](https://fleetpulse-ops.pages.dev) |
 | [Shared server, storage and payments](https://github.com/company-partner-demo-org/hub-venture-runtime) | Nearly done | The new Stripe payments published, and tested with a Stripe test account |  |
 | [Sterling Fulfillment](https://github.com/company-partner-demo-org/sterling-fulfillment) | Nearly done | Shopify and EasyPost test accounts, a server, and a trial in a real warehouse. The site still shows the old walkthrough | [Open](https://sterling-fulfillment.hub-ecosystem.workers.dev) |
 | [Sunday Kitchens](https://github.com/company-partner-demo-org/sunday-kitchens) | Nearly done | Stripe and email test accounts, a server, and real products. The site still shows the old walkthrough | [Open](https://sunday-kitchens.hub-ecosystem.workers.dev) |
 | [Bennett Grounds](https://github.com/company-partner-demo-org/bennett-grounds) | In progress | The working version finished, then payment, email and text message accounts, and a server |  |
 | [BotFlow](https://github.com/company-partner-demo-org/botflow) | In progress | Automations that run with no browser open, then a real sign-in | [Open](https://botflow-tech.pages.dev) |
-| [FleetPulse](https://github.com/company-partner-demo-org/fleetpulse) | In progress | Monitoring that keeps running with no browser open, then a real sign-in | [Open](https://fleetpulse-ops.pages.dev) |
 | [Aegis Robotics Insurance](https://github.com/company-partner-demo-org/aegis-robotics-insurance) | Needs a live test | A real sign-in and a full run on the live site | [Open](https://aegis-robotics-insurance.pages.dev) |
 | [AI assistant demo](https://github.com/company-partner-demo-org/demo-ai-assistant) | Needs a live test | A real sign-in and a full run on the live site | [Open](https://hub-demo-ai-assistant.pages.dev) |
 | [AssayLine](https://github.com/company-partner-demo-org/assayline) | Needs a live test | A real sign-in and a full run on the live site | [Open](https://assayline.pages.dev) |
