@@ -6,8 +6,7 @@ All 178 repos, checked 27 December 2026. Most are private, so their links only o
 |---|---:|---|
 | Done | 3 | Nothing left to do |
 | Works live | 2 | Sign-in works and a real job has finished on the live site |
-| Nearly done | 11 | Built and passing its tests, but not yet tried with real accounts or released |
-| In progress | 6 | Being built now |
+| Nearly done | 17 | Built and passing its tests, but not yet tried with real accounts or released |
 | Needs a live test | 12 | Live and people can sign in, but there’s no record of a finished job |
 | Needs sign-in | 7 | Live, but people can’t sign in yet |
 | Not reviewed | 1 | Not checked properly yet |
@@ -22,10 +21,14 @@ All 178 repos, checked 27 December 2026. Most are private, so their links only o
 | [Shared test and deploy tools](https://github.com/company-partner-demo-org/hub-ecosystem-kit) | Done | Nothing. For our own use |  |
 | [PolicyPit](https://github.com/company-partner-demo-org/policypit) | Works live | Real users | [Open](https://policypit.pages.dev) |
 | [ShiftDeck](https://github.com/company-partner-demo-org/shiftdeck) | Works live | Real users | [Open](https://shiftdeck-inc.pages.dev) |
+| [Beacon Quality](https://github.com/company-partner-demo-org/beacon-quality) | Nearly done | A server, and a trial beside a plant’s own release process. The site still shows the old walkthrough | [Open](https://beacon-quality.pages.dev) |
+| [Bell Appliance](https://github.com/company-partner-demo-org/bell-appliance) | Nearly done | A server, and a trial beside an appliance maker’s own test records. The site still shows the old walkthrough | [Open](https://bell-appliance.pages.dev) |
 | [Bennett Grounds](https://github.com/company-partner-demo-org/bennett-grounds) | Nearly done | Stripe, email and text message accounts, a server, and a trial with a real crew. The site shows the old walkthrough | [Open](https://bennett-grounds.pages.dev) |
 | [BotFlow](https://github.com/company-partner-demo-org/botflow) | Nearly done | A Hub access key, an always-on computer and a trial with real routines. The site still shows the older version | [Open](https://botflow-tech.pages.dev) |
+| [Copperline](https://github.com/company-partner-demo-org/copperline) | Nearly done | A server, a test copy of NetBox, and one real cable change. The site still shows the old walkthrough | [Open](https://copperline.hub-ecosystem.workers.dev) |
 | [FleetPulse](https://github.com/company-partner-demo-org/fleetpulse) | Nearly done | A Hub key, a paging account, an always-on computer, and a trial beside current alerts. The site still shows the older board | [Open](https://fleetpulse-ops.pages.dev) |
 | [Harlan Storage](https://github.com/company-partner-demo-org/harlan-storage) | Nearly done | A server, and a trial month rebuilt for a real warehouse. The site still shows the old walkthrough | [Open](https://harlan-storage.pages.dev) |
+| [Hollis Linen Service](https://github.com/company-partner-demo-org/hollis-linen-service) | Nearly done | A server, an email account, and a trial month beside a linen service’s own counts. The site still shows the old walkthrough | [Open](https://hollis-linen-service.hub-ecosystem.workers.dev) |
 | [Mill Run](https://github.com/company-partner-demo-org/mill-run) | Nearly done | A server, an email account, and a trial with live jobs in a real shop. The site still shows the old walkthrough | [Open](https://mill-run-cqf.pages.dev) |
 | [Miller Bakehouse](https://github.com/company-partner-demo-org/miller-bakehouse) | Nearly done | A server, an email account, and a trial beside a bakery’s own sheets. The site still shows the old walkthrough | [Open](https://miller-bakehouse.hub-ecosystem.workers.dev) |
 | [Shared server, storage and payments](https://github.com/company-partner-demo-org/hub-venture-runtime) | Nearly done | The new Stripe payments published, and tested with a Stripe test account |  |
@@ -33,12 +36,8 @@ All 178 repos, checked 27 December 2026. Most are private, so their links only o
 | [Station Twelve](https://github.com/company-partner-demo-org/station-twelve) | Nearly done | A server, a trial warehouse, and one merchant’s Loop account. The site still shows the old walkthrough | [Open](https://station-twelve.pages.dev) |
 | [Sterling Fulfillment](https://github.com/company-partner-demo-org/sterling-fulfillment) | Nearly done | Shopify and EasyPost test accounts, a server, and a trial in a real warehouse. The site still shows the old walkthrough | [Open](https://sterling-fulfillment.hub-ecosystem.workers.dev) |
 | [Sunday Kitchens](https://github.com/company-partner-demo-org/sunday-kitchens) | Nearly done | Stripe and email test accounts, a server, and real products. The site still shows the old walkthrough | [Open](https://sunday-kitchens.hub-ecosystem.workers.dev) |
-| [Beacon Quality](https://github.com/company-partner-demo-org/beacon-quality) | In progress | Being rebuilt as a working product. The site still shows the old walkthrough | [Open](https://beacon-quality.pages.dev) |
-| [Bell Appliance](https://github.com/company-partner-demo-org/bell-appliance) | In progress | Being rebuilt as a working product. The site still shows the old walkthrough | [Open](https://bell-appliance.pages.dev) |
-| [Copperline](https://github.com/company-partner-demo-org/copperline) | In progress | Being rebuilt as a working product. The site still shows the old walkthrough | [Open](https://copperline.hub-ecosystem.workers.dev) |
-| [Hollis Linen Service](https://github.com/company-partner-demo-org/hollis-linen-service) | In progress | Being rebuilt as a working product. The site still shows the old walkthrough | [Open](https://hollis-linen-service.hub-ecosystem.workers.dev) |
-| [Walter Moving](https://github.com/company-partner-demo-org/walter-moving) | In progress | Being rebuilt as a working product. The site still shows the old walkthrough | [Open](https://walter-moving.pages.dev) |
-| [Whitaker Maintenance](https://github.com/company-partner-demo-org/whitaker-maintenance) | In progress | Being rebuilt as a working product. The site still shows the old walkthrough | [Open](https://whitaker-maintenance.pages.dev) |
+| [Walter Moving](https://github.com/company-partner-demo-org/walter-moving) | Nearly done | A transport lawyer’s review, a server, and one real move. The site still shows the old walkthrough | [Open](https://walter-moving.pages.dev) |
+| [Whitaker Maintenance](https://github.com/company-partner-demo-org/whitaker-maintenance) | Nearly done | A lawyer’s review of its photo rule, a server, and one real home on real phones. The site still shows the old walkthrough | [Open](https://whitaker-maintenance.pages.dev) |
 | [Aegis Robotics Insurance](https://github.com/company-partner-demo-org/aegis-robotics-insurance) | Needs a live test | One full job on the live site | [Open](https://aegis-robotics-insurance.pages.dev) |
 | [AI assistant demo](https://github.com/company-partner-demo-org/demo-ai-assistant) | Needs a live test | One full job on the live site | [Open](https://hub-demo-ai-assistant.pages.dev) |
 | [AssayLine](https://github.com/company-partner-demo-org/assayline) | Needs a live test | One full job on the live site | [Open](https://assayline.pages.dev) |
