@@ -6,11 +6,12 @@ All 178 repos, checked 27 December 2026. Most are private, so their links only o
 |---|---:|---|
 | Done | 3 | Nothing left to do |
 | Works live | 2 | Sign-in works and a real job has finished on the live site |
-| Nearly done | 6 | Built and passing its tests, but not yet tried with real accounts or released |
+| Nearly done | 11 | Built and passing its tests, but not yet tried with real accounts or released |
+| In progress | 6 | Being built now |
 | Needs a live test | 12 | Live and people can sign in, but there’s no record of a finished job |
 | Needs sign-in | 7 | Live, but people can’t sign in yet |
 | Not reviewed | 1 | Not checked properly yet |
-| Website only | 147 | You can browse the site, but it doesn’t do real work yet |
+| Website only | 136 | You can browse the site, but it doesn’t do real work yet |
 
 ## All repos
 
@@ -24,9 +25,20 @@ All 178 repos, checked 27 December 2026. Most are private, so their links only o
 | [Bennett Grounds](https://github.com/company-partner-demo-org/bennett-grounds) | Nearly done | Stripe, email and text message accounts, a server, and a trial with a real crew. The site shows the old walkthrough | [Open](https://bennett-grounds.pages.dev) |
 | [BotFlow](https://github.com/company-partner-demo-org/botflow) | Nearly done | A Hub access key, an always-on computer and a trial with real routines. The site still shows the older version | [Open](https://botflow-tech.pages.dev) |
 | [FleetPulse](https://github.com/company-partner-demo-org/fleetpulse) | Nearly done | A Hub key, a paging account, an always-on computer, and a trial beside current alerts. The site still shows the older board | [Open](https://fleetpulse-ops.pages.dev) |
+| [Harlan Storage](https://github.com/company-partner-demo-org/harlan-storage) | Nearly done | A server, and a trial month rebuilt for a real warehouse. The site still shows the old walkthrough | [Open](https://harlan-storage.pages.dev) |
+| [Mill Run](https://github.com/company-partner-demo-org/mill-run) | Nearly done | A server, an email account, and a trial with live jobs in a real shop. The site still shows the old walkthrough | [Open](https://mill-run-cqf.pages.dev) |
+| [Miller Bakehouse](https://github.com/company-partner-demo-org/miller-bakehouse) | Nearly done | A server, an email account, and a trial beside a bakery’s own sheets. The site still shows the old walkthrough | [Open](https://miller-bakehouse.hub-ecosystem.workers.dev) |
 | [Shared server, storage and payments](https://github.com/company-partner-demo-org/hub-venture-runtime) | Nearly done | The new Stripe payments published, and tested with a Stripe test account |  |
+| [Standard Kitchens](https://github.com/company-partner-demo-org/standard-kitchens) | Nearly done | A food-safety review, a server, and a trial in a real kitchen. The site still shows the old walkthrough | [Open](https://standard-kitchens.hub-ecosystem.workers.dev) |
+| [Station Twelve](https://github.com/company-partner-demo-org/station-twelve) | Nearly done | A server, a trial warehouse, and one merchant’s Loop account. The site still shows the old walkthrough | [Open](https://station-twelve.pages.dev) |
 | [Sterling Fulfillment](https://github.com/company-partner-demo-org/sterling-fulfillment) | Nearly done | Shopify and EasyPost test accounts, a server, and a trial in a real warehouse. The site still shows the old walkthrough | [Open](https://sterling-fulfillment.hub-ecosystem.workers.dev) |
 | [Sunday Kitchens](https://github.com/company-partner-demo-org/sunday-kitchens) | Nearly done | Stripe and email test accounts, a server, and real products. The site still shows the old walkthrough | [Open](https://sunday-kitchens.hub-ecosystem.workers.dev) |
+| [Beacon Quality](https://github.com/company-partner-demo-org/beacon-quality) | In progress | Being rebuilt as a working product. The site still shows the old walkthrough | [Open](https://beacon-quality.pages.dev) |
+| [Bell Appliance](https://github.com/company-partner-demo-org/bell-appliance) | In progress | Being rebuilt as a working product. The site still shows the old walkthrough | [Open](https://bell-appliance.pages.dev) |
+| [Copperline](https://github.com/company-partner-demo-org/copperline) | In progress | Being rebuilt as a working product. The site still shows the old walkthrough | [Open](https://copperline.hub-ecosystem.workers.dev) |
+| [Hollis Linen Service](https://github.com/company-partner-demo-org/hollis-linen-service) | In progress | Being rebuilt as a working product. The site still shows the old walkthrough | [Open](https://hollis-linen-service.hub-ecosystem.workers.dev) |
+| [Walter Moving](https://github.com/company-partner-demo-org/walter-moving) | In progress | Being rebuilt as a working product. The site still shows the old walkthrough | [Open](https://walter-moving.pages.dev) |
+| [Whitaker Maintenance](https://github.com/company-partner-demo-org/whitaker-maintenance) | In progress | Being rebuilt as a working product. The site still shows the old walkthrough | [Open](https://whitaker-maintenance.pages.dev) |
 | [Aegis Robotics Insurance](https://github.com/company-partner-demo-org/aegis-robotics-insurance) | Needs a live test | One full job on the live site | [Open](https://aegis-robotics-insurance.pages.dev) |
 | [AI assistant demo](https://github.com/company-partner-demo-org/demo-ai-assistant) | Needs a live test | One full job on the live site | [Open](https://hub-demo-ai-assistant.pages.dev) |
 | [AssayLine](https://github.com/company-partner-demo-org/assayline) | Needs a live test | One full job on the live site | [Open](https://assayline.pages.dev) |
@@ -59,8 +71,6 @@ All 178 repos, checked 27 December 2026. Most are private, so their links only o
 | [Arthur](https://github.com/company-partner-demo-org/arthur) | Website only | Real accounts, orders and records in place of the sample ones | [Open](https://arthur.hub-ecosystem.workers.dev) |
 | [Aubrey](https://github.com/company-partner-demo-org/aubrey) | Website only | Real accounts, orders and records in place of the sample ones | [Open](https://aubrey-9px.pages.dev) |
 | [Baxter Plastics](https://github.com/company-partner-demo-org/baxter-plastics) | Website only | Real accounts, orders and records in place of the sample ones | [Open](https://baxter-plastics.pages.dev) |
-| [Beacon Quality](https://github.com/company-partner-demo-org/beacon-quality) | Website only | Real accounts, orders and records in place of the sample ones | [Open](https://beacon-quality.pages.dev) |
-| [Bell Appliance](https://github.com/company-partner-demo-org/bell-appliance) | Website only | Real accounts, orders and records in place of the sample ones | [Open](https://bell-appliance.pages.dev) |
 | [Benny](https://github.com/company-partner-demo-org/benny) | Website only | Real accounts, orders and records in place of the sample ones | [Open](https://benny.hub-ecosystem.workers.dev) |
 | [Bert](https://github.com/company-partner-demo-org/bert) | Website only | Real accounts, orders and records in place of the sample ones | [Open](https://bert.hub-ecosystem.workers.dev) |
 | [Briar Finishing](https://github.com/company-partner-demo-org/briar-finishing) | Website only | Real accounts, orders and records in place of the sample ones | [Open](https://briar-finishing.hub-ecosystem.workers.dev) |
@@ -77,7 +87,6 @@ All 178 repos, checked 27 December 2026. Most are private, so their links only o
 | [Clive](https://github.com/company-partner-demo-org/clive) | Website only | Real accounts, orders and records in place of the sample ones | [Open](https://clive.hub-ecosystem.workers.dev) |
 | [Clyde](https://github.com/company-partner-demo-org/clyde) | Website only | Real accounts, orders and records in place of the sample ones | [Open](https://clyde.hub-ecosystem.workers.dev) |
 | [Continental Processing](https://github.com/company-partner-demo-org/continental-processing) | Website only | Real accounts, orders and records in place of the sample ones | [Open](https://continental-processing.pages.dev) |
-| [Copperline](https://github.com/company-partner-demo-org/copperline) | Website only | Real accounts, orders and records in place of the sample ones | [Open](https://copperline.hub-ecosystem.workers.dev) |
 | [Corner Basket](https://github.com/company-partner-demo-org/corner-basket) | Website only | Real accounts, orders and records in place of the sample ones | [Open](https://corner-basket.hub-ecosystem.workers.dev) |
 | [Crown Grading](https://github.com/company-partner-demo-org/crown-grading) | Website only | Real accounts, orders and records in place of the sample ones | [Open](https://crown-grading.pages.dev) |
 | [Della](https://github.com/company-partner-demo-org/della) | Website only | Real accounts, orders and records in place of the sample ones | [Open](https://della.hub-ecosystem.workers.dev) |
@@ -114,13 +123,11 @@ All 178 repos, checked 27 December 2026. Most are private, so their links only o
 | [Green Apron](https://github.com/company-partner-demo-org/green-apron) | Website only | Real accounts, orders and records in place of the sample ones | [Open](https://green-apron.hub-ecosystem.workers.dev) |
 | [Gus](https://github.com/company-partner-demo-org/gus) | Website only | Real accounts, orders and records in place of the sample ones | [Open](https://gus-68k.pages.dev) |
 | [Harding Hardware](https://github.com/company-partner-demo-org/harding-hardware) | Website only | Real accounts, orders and records in place of the sample ones | [Open](https://harding-hardware.pages.dev) |
-| [Harlan Storage](https://github.com/company-partner-demo-org/harlan-storage) | Website only | Real accounts, orders and records in place of the sample ones | [Open](https://harlan-storage.pages.dev) |
 | [Harvey](https://github.com/company-partner-demo-org/harvey) | Website only | Real accounts, orders and records in place of the sample ones | [Open](https://harvey-eck.pages.dev) |
 | [Hattie](https://github.com/company-partner-demo-org/hattie) | Website only | Real accounts, orders and records in place of the sample ones | [Open](https://hattie.hub-ecosystem.workers.dev) |
 | [Hayes Transport](https://github.com/company-partner-demo-org/hayes-transport) | Website only | Real accounts, orders and records in place of the sample ones | [Open](https://hayes-transport.pages.dev) |
 | [Hearth Line](https://github.com/company-partner-demo-org/hearth-line) | Website only | Real accounts, orders and records in place of the sample ones | [Open](https://hearth-line.hub-ecosystem.workers.dev) |
 | [Helen](https://github.com/company-partner-demo-org/helen) | Website only | Real accounts, orders and records in place of the sample ones | [Open](https://helen-4u9.pages.dev) |
-| [Hollis Linen Service](https://github.com/company-partner-demo-org/hollis-linen-service) | Website only | Real accounts, orders and records in place of the sample ones | [Open](https://hollis-linen-service.hub-ecosystem.workers.dev) |
 | [Hugh](https://github.com/company-partner-demo-org/hugh) | Website only | Real accounts, orders and records in place of the sample ones | [Open](https://hugh.hub-ecosystem.workers.dev) |
 | [Ida](https://github.com/company-partner-demo-org/ida) | Website only | Real accounts, orders and records in place of the sample ones | [Open](https://ida.hub-ecosystem.workers.dev) |
 | [Inez](https://github.com/company-partner-demo-org/inez) | Website only | Real accounts, orders and records in place of the sample ones | [Open](https://inez-c53.pages.dev) |
@@ -143,8 +150,6 @@ All 178 repos, checked 27 December 2026. Most are private, so their links only o
 | [Mercy Street Laundry](https://github.com/company-partner-demo-org/mercy-street-laundry) | Website only | Real accounts, orders and records in place of the sample ones | [Open](https://mercy-street-laundry.hub-ecosystem.workers.dev) |
 | [Meridian Industrial](https://github.com/company-partner-demo-org/meridian-industrial) | Website only | Real accounts, orders and records in place of the sample ones | [Open](https://meridian-industrial.hub-ecosystem.workers.dev) |
 | [Mildred](https://github.com/company-partner-demo-org/mildred) | Website only | Real accounts, orders and records in place of the sample ones | [Open](https://mildred.hub-ecosystem.workers.dev) |
-| [Mill Run](https://github.com/company-partner-demo-org/mill-run) | Website only | Real accounts, orders and records in place of the sample ones | [Open](https://mill-run-cqf.pages.dev) |
-| [Miller Bakehouse](https://github.com/company-partner-demo-org/miller-bakehouse) | Website only | Real accounts, orders and records in place of the sample ones | [Open](https://miller-bakehouse.hub-ecosystem.workers.dev) |
 | [Morris](https://github.com/company-partner-demo-org/morris) | Website only | Real accounts, orders and records in place of the sample ones | [Open](https://morris.hub-ecosystem.workers.dev) |
 | [Murray](https://github.com/company-partner-demo-org/murray) | Website only | Real accounts, orders and records in place of the sample ones | [Open](https://murray.hub-ecosystem.workers.dev) |
 | [Nellie](https://github.com/company-partner-demo-org/nellie) | Website only | Real accounts, orders and records in place of the sample ones | [Open](https://nellie.hub-ecosystem.workers.dev) |
@@ -172,9 +177,7 @@ All 178 repos, checked 27 December 2026. Most are private, so their links only o
 | [Silas](https://github.com/company-partner-demo-org/silas) | Website only | Real accounts, orders and records in place of the sample ones | [Open](https://silas.hub-ecosystem.workers.dev) |
 | [Spindle Robotics](https://github.com/company-partner-demo-org/spindle-robotics) | Website only | Real accounts, orders and records in place of the sample ones | [Open](https://spindle-robotics.pages.dev) |
 | [Standard Assembly](https://github.com/company-partner-demo-org/standard-assembly) | Website only | Real accounts, orders and records in place of the sample ones | [Open](https://standard-assembly.hub-ecosystem.workers.dev) |
-| [Standard Kitchens](https://github.com/company-partner-demo-org/standard-kitchens) | Website only | Real accounts, orders and records in place of the sample ones | [Open](https://standard-kitchens.hub-ecosystem.workers.dev) |
 | [Stanley](https://github.com/company-partner-demo-org/stanley) | Website only | Real accounts, orders and records in place of the sample ones | [Open](https://stanley-6i4.pages.dev) |
-| [Station Twelve](https://github.com/company-partner-demo-org/station-twelve) | Website only | Real accounts, orders and records in place of the sample ones | [Open](https://station-twelve.pages.dev) |
 | [Switchyard](https://github.com/company-partner-demo-org/switchyard) | Website only | Real accounts, orders and records in place of the sample ones | [Open](https://switchyard.hub-ecosystem.workers.dev) |
 | [The Hollis](https://github.com/company-partner-demo-org/the-hollis) | Website only | Real accounts, orders and records in place of the sample ones | [Open](https://the-hollis.hub-ecosystem.workers.dev) |
 | [The Linden](https://github.com/company-partner-demo-org/the-linden) | Website only | Real accounts, orders and records in place of the sample ones | [Open](https://the-linden.pages.dev) |
@@ -184,11 +187,9 @@ All 178 repos, checked 27 December 2026. Most are private, so their links only o
 | [Viola](https://github.com/company-partner-demo-org/viola) | Website only | Real accounts, orders and records in place of the sample ones | [Open](https://viola.hub-ecosystem.workers.dev) |
 | [Wallace](https://github.com/company-partner-demo-org/wallace) | Website only | Real accounts, orders and records in place of the sample ones | [Open](https://wallace.hub-ecosystem.workers.dev) |
 | [Walter](https://github.com/company-partner-demo-org/walter) | Website only | Real accounts, orders and records in place of the sample ones | [Open](https://walter.hub-ecosystem.workers.dev) |
-| [Walter Moving](https://github.com/company-partner-demo-org/walter-moving) | Website only | Real accounts, orders and records in place of the sample ones | [Open](https://walter-moving.pages.dev) |
 | [Warren Uniform](https://github.com/company-partner-demo-org/warren-uniform) | Website only | Real accounts, orders and records in place of the sample ones | [Open](https://warren-uniform.hub-ecosystem.workers.dev) |
 | [Washhouse Systems](https://github.com/company-partner-demo-org/washhouse-systems) | Website only | Real accounts, orders and records in place of the sample ones | [Open](https://washhouse-systems.hub-ecosystem.workers.dev) |
 | [Welles](https://github.com/company-partner-demo-org/welles) | Website only | Real accounts, orders and records in place of the sample ones | [Open](https://welles.hub-ecosystem.workers.dev) |
-| [Whitaker Maintenance](https://github.com/company-partner-demo-org/whitaker-maintenance) | Website only | Real accounts, orders and records in place of the sample ones | [Open](https://whitaker-maintenance.pages.dev) |
 | [Wilbur](https://github.com/company-partner-demo-org/wilbur) | Website only | Real accounts, orders and records in place of the sample ones | [Open](https://wilbur.hub-ecosystem.workers.dev) |
 | [Wilfred](https://github.com/company-partner-demo-org/wilfred) | Website only | Real accounts, orders and records in place of the sample ones | [Open](https://wilfred.hub-ecosystem.workers.dev) |
 | [Willard](https://github.com/company-partner-demo-org/willard) | Website only | Real accounts, orders and records in place of the sample ones | [Open](https://willard-emr.pages.dev) |
